@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="gu">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Free Gujarati & Utility Android Apps Download | ખાતાવહી, Masterji AI, કુળદેવી જાપ, Smart Fab</title>
+    <title>Free Utility & AI Android Apps Download | Khata Book, Masterji AI, Kuldevi Jaap, Smart Fab</title>
     
-    <!-- SEO Meta Tags (Gujarati + English Keywords) -->
-    <meta name="description" content="Download free useful Android APK apps: Smart Khatavahi Khata Book (ખાતાવહી હિસાબ કિતાબ), Masterji AI Maths Solver (ગણિત શીખો), Kuldevi Jaap Mala (કુળદેવી જાપ માળા), and Smart Fab (ફેબ્રિકેશન કેલ્ક્યુલેટર).">
-    <meta name="keywords" content="Khatavahi app, Khata book gujarati, ખાતાવહી એપ, હિસાબ કિતાબ, Masterji AI apk, Maths solver app, ગણિત એપ, Kuldevi Jaap app, કુળદેવી જાપ, મંત્ર જાપ માળા, Smart Fab app, Fabrication calculator, VishwakarmaFabMath, Free Android APK download">
+    <!-- SEO Meta Tags (English + Hindi + Gujarati Keywords for All India) -->
+    <meta name="description" content="Download free useful Android APK apps: Khatavahi Khata Book (खाता बही ऐप), Masterji AI Maths Solver (गणित सीखने का ऐप), Kuldevi Jaap Mala (कुलदेवी मंत्र जाप), and Smart Fab (फैब्रिकेशन कैलकुलेटर).">
+    <meta name="keywords" content="Khata book app, Khatavahi app, डिजिटल खाता बही, Masterji AI apk, AI Maths solver app, गणित का ऐप, Kuldevi Jaap app, कुलदेवी जाप माला, Mantra counter app, Smart Fab app, Fabrication calculator, VishwakarmaFabMath, Free Android APK download India">
     <meta name="author" content="vips4895">
     <meta name="robots" content="index, follow">
 
@@ -27,8 +27,27 @@
             background: linear-gradient(135deg, #1e3c72, #2a5298);
             color: white;
             text-align: center;
-            padding: 35px 20px;
+            padding: 35px 20px 25px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .lang-switch {
+            margin-top: 15px;
+        }
+        .lang-btn {
+            background-color: #ff9800;
+            color: #fff;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background-color 0.2s;
+        }
+        .lang-btn:hover {
+            background-color: #e68900;
         }
         header h1 {
             font-size: 28px;
@@ -105,7 +124,7 @@
             text-align: center;
             font-size: 13px;
             color: #666;
-            margin-top: 10px;
+            margin-top: 15px;
             padding: 0 15px;
         }
     </style>
@@ -113,19 +132,22 @@
 <body>
 
     <header>
-        <h1>📱 ઉપયોગી એન્ડ્રોઇડ એપ્સ (Useful Android Apps)</h1>
-        <p>તમારા રોજિંદા કામ, હિસાબ, અભ્યાસ અને ભક્તિ માટેની ફ્રી એપ્સ ડાઉનલોડ કરો</p>
+        <h1 id="main-title">📱 Useful Android Apps (Direct APK)</h1>
+        <p id="main-sub">Download free utility, business, education, and devotional apps for your daily needs</p>
+        <div class="lang-switch">
+            <button id="toggle-lang" class="lang-btn" onclick="switchLang()">🌐 हिंदी में देखें (Switch to Hindi)</button>
+        </div>
     </header>
 
-    <p class="note">નોંધ: એપ ડાઉનલોડ કર્યા પછી ઇન્સ્ટોલ કરવા માટે ફોનમાં "Install from Unknown Sources" ની પરવાનગી આપવી.</p>
+    <p id="install-note" class="note">Note: After downloading the APK, please allow "Install from Unknown Sources" in your phone settings to install.</p>
 
     <div class="container">
         <!-- App 1: Khatavahi -->
         <div class="app-card">
             <div>
-                <div class="app-title">📒 ખાતાવહી (Khata Book)</div>
-                <div class="app-subtitle">Smart Khatavahi & Hisab Kitab App</div>
-                <p class="app-desc">તમારા ધંધા અને ઘરના રોજિંદા હિસાબ-કિતાબ, ઉધાર-જમા અને ગ્રાહકોની લેવડદેવડ સરળતાથી સાચવવા માટેની ઉત્તમ ગુજરાતી ખાતાવહી એપ.</p>
+                <div id="t-khata" class="app-title">📒 Khatavahi (Khata Book)</div>
+                <div id="s-khata" class="app-subtitle">Smart Digital Ledger & Hisab Kitab App</div>
+                <p id="d-khata" class="app-desc">Easily manage your daily business and personal accounts, credit-debit entries, and customer transactions with this simple Khata Book app.</p>
             </div>
             <a id="btn-khata" class="download-btn">⬇️ Download APK</a>
         </div>
@@ -133,9 +155,9 @@
         <!-- App 2: Masterji AI -->
         <div class="app-card">
             <div>
-                <div class="app-title">🤖 Masterji AI (Maths)</div>
-                <div class="app-subtitle">AI Maths Solver & Learning App</div>
-                <p class="app-desc">ગણિત (Maths) ના અઘરા દાખલાઓના જવાબ અને સમજૂતી તરત જ મેળવો. વિદ્યાર્થીઓ માટે ગણિત શીખવાની સ્માર્ટ AI એપ.</p>
+                <div id="t-masterji" class="app-title">🤖 Masterji AI (Maths)</div>
+                <div id="s-masterji" class="app-subtitle">AI Maths Solver & Learning Assistant</div>
+                <p id="d-masterji" class="app-desc">Get instant solutions and step-by-step explanations for tough Maths problems. A smart AI study companion designed for students.</p>
             </div>
             <a id="btn-masterji" class="download-btn">⬇️ Download APK</a>
         </div>
@@ -143,9 +165,9 @@
         <!-- App 3: Kuldevi Jaap -->
         <div class="app-card">
             <div>
-                <div class="app-title">🙏 કુળદેવી જાપ (Kuldevi Jaap)</div>
-                <div class="app-subtitle">Digital Mantra Jaap & Bhakti Mala</div>
-                <p class="app-desc">તમારા કુળદેવી માતાજી અને ઈષ્ટદેવના મંત્ર જાપ, માળા ગણતરી અને રોજિંદી ભક્તિ કરવા માટેની સરળ અને પવિત્ર એપ.</p>
+                <div id="t-kuldevi" class="app-title">🙏 Kuldevi Jaap</div>
+                <div id="s-kuldevi" class="app-subtitle">Digital Mantra Jaap & Bhakti Mala</div>
+                <p id="d-kuldevi" class="app-desc">A peaceful and easy-to-use digital mala counter app for daily Kuldevi Mataji mantra chanting, jaap counting, and devotion.</p>
             </div>
             <a id="btn-kuldevi" class="download-btn">⬇️ Download APK</a>
         </div>
@@ -153,9 +175,9 @@
         <!-- App 4: Smart Fab -->
         <div class="app-card">
             <div>
-                <div class="app-title">🛠️ Smart Fab</div>
-                <div class="app-subtitle">Smart Fabrication & Measurement App</div>
-                <p class="app-desc">ફેબ્રિકેશન (Fabrication) કામકાજ, માપણી અને ચોક્કસ ગણતરીઓ (FabMath) ઝડપથી અને ભૂલ વગર કરવા માટેની ખાસ એપ.</p>
+                <div id="t-smartfab" class="app-title">🛠️ Smart Fab</div>
+                <div id="s-smartfab" class="app-subtitle">Smart Fabrication & Measurement App</div>
+                <p id="d-smartfab" class="app-desc">A specialized tool for fabrication work, accurate measurements, and fast engineering calculations (FabMath) without errors.</p>
             </div>
             <a id="btn-smartfab" class="download-btn">⬇️ Download APK</a>
         </div>
@@ -166,11 +188,62 @@
     </footer>
 
     <script>
+        // Direct Download Links Setup
         const u = [104,116,116,112,115,58,47,47,100,114,105,118,101,46,103,111,111,103,108,101,46,99,111,109,47,117,99,63,101,120,112,111,114,116,61,100,111,119,110,108,111,97,100,38,105,100,61].map(c => String.fromCharCode(c)).join('');
         document.getElementById("btn-khata").href = u + "1YNv5V6ciR9fldWG_eTlS266-rJIaPSem";
         document.getElementById("btn-masterji").href = u + "1CByYic7xAWvo09BTcCukdeD5oqB5Kf2R";
         document.getElementById("btn-kuldevi").href = u + "1We_P0TtbutbMeBq63TtrWn5JVnmYNs0I";
         document.getElementById("btn-smartfab").href = u + "1w10_gQwtaiT51IIEMLcF2drMLEmYG5ZN";
+
+        // Language Toggle (English <-> Hindi)
+        let currentLang = "en";
+        function switchLang() {
+            if (currentLang === "en") {
+                currentLang = "hi";
+                document.getElementById("toggle-lang").innerText = "🌐 Read in English";
+                document.getElementById("main-title").innerText = "📱 उपयोगी एंड्रॉइड ऐप्स (Direct APK)";
+                document.getElementById("main-sub").innerText = "आपके रोज़मर्रा के काम, हिसाब, पढ़ाई और भक्ति के लिए मुफ्त ऐप्स डाउनलोड करें";
+                document.getElementById("install-note").innerText = "नोट: APK डाउनलोड करने के बाद इंस्टॉल करने के लिए फोन में 'Install from Unknown Sources' की अनुमति दें।";
+                
+                document.getElementById("t-khata").innerText = "📒 खातावही (Khata Book)";
+                document.getElementById("s-khata").innerText = "डिजिटल लेज़र और हिसाब-किताब ऐप";
+                document.getElementById("d-khata").innerText = "अपने व्यापार और घर के रोज़मर्रा के हिसाब-किताब, उधार-जमा और ग्राहकों के लेन-देन को आसानी से संभालने के लिए बेहतरीन खाताबही ऐप।";
+
+                document.getElementById("t-masterji").innerText = "🤖 Masterji AI (गणित ऐप)";
+                document.getElementById("s-masterji").innerText = "AI गणित सॉल्वर और लर्निंग ऐप";
+                document.getElementById("d-masterji").innerText = "गणित (Maths) के कठिन सवालों के जवाब और आसान समाधान तुरंत पाएं। छात्रों के लिए गणित सीखने का स्मार्ट AI साथी।";
+
+                document.getElementById("t-kuldevi").innerText = "🙏 कुलदेवी जाप (Kuldevi Jaap)";
+                document.getElementById("s-kuldevi").innerText = "डिजिटल मंत्र जाप और भक्ति माला";
+                document.getElementById("d-kuldevi").innerText = "अपनी कुलदेवी माताजी और इष्टदेव के मंत्र जाप, माला गिनती और दैनिक भक्ति करने के लिए एक सरल और पवित्र ऐप।";
+
+                document.getElementById("t-smartfab").innerText = "🛠️ Smart Fab";
+                document.getElementById("s-smartfab").innerText = "स्मार्ट फैब्रिकेशन और माप कैलकुलेटर";
+                document.getElementById("d-smartfab").innerText = "फैब्रिकेशन (Fabrication) के काम, सही माप और तेज़ इंजीनियरिंग गणना (FabMath) बिना किसी गलती के करने के लिए विशेष ऐप।";
+            } else {
+                currentLang = "en";
+                document.getElementById("toggle-lang").innerText = "🌐 हिंदी में देखें (Switch to Hindi)";
+                document.getElementById("main-title").innerText = "📱 Useful Android Apps (Direct APK)";
+                document.getElementById("main-sub").innerText = "Download free utility, business, education, and devotional apps for your daily needs";
+                document.getElementById("install-note").innerText = "Note: After downloading the APK, please allow \"Install from Unknown Sources\" in your phone settings to install.";
+
+                document.getElementById("t-khata").innerText = "📒 Khatavahi (Khata Book)";
+                document.getElementById("s-khata").innerText = "Smart Digital Ledger & Hisab Kitab App";
+                document.getElementById("d-khata").innerText = "Easily manage your daily business and personal accounts, credit-debit entries, and customer transactions with this simple Khata Book app.";
+
+                document.getElementById("t-masterji").innerText = "🤖 Masterji AI (Maths)";
+                document.getElementById("s-masterji").innerText = "AI Maths Solver & Learning Assistant";
+                document.getElementById("d-masterji").innerText = "Get instant solutions and step-by-step explanations for tough Maths problems. A smart AI study companion designed for students.";
+
+                document.getElementById("t-kuldevi").innerText = "🙏 Kuldevi Jaap";
+                document.getElementById("s-kuldevi").innerText = "Digital Mantra Jaap & Bhakti Mala";
+                document.getElementById("d-kuldevi").innerText = "A peaceful and easy-to-use digital mala counter app for daily Kuldevi Mataji mantra chanting, jaap counting, and devotion.";
+
+                document.getElementById("t-smartfab").innerText = "🛠️ Smart Fab";
+                document.getElementById("s-smartfab").innerText = "Smart Fabrication & Measurement App";
+                document.getElementById("d-smartfab").innerText = "A specialized tool for fabrication work, accurate measurements, and fast engineering calculations (FabMath) without errors.";
+            }
+        }
     </script>
 
 </body>
